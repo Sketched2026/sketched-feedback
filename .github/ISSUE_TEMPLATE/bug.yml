@@ -1,0 +1,89 @@
+name: Bug report
+description: Something in Sketched broke, froze, or looked wrong.
+title: "[Bug]: "
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time. A screenshot is usually worth more than a paragraph — you can paste one straight into the last field.
+
+        Sketched's own "Send feedback" dialog fills most of this in for you.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What you were doing, and what went wrong instead.
+      placeholder: I opened a Build board and the canvas stayed empty…
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: If you can make it happen again, the shortest path there.
+      placeholder: |
+        1. Open a Canvas board
+        2. Ask the agent to add three cards
+        3. …
+    validations:
+      required: false
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+      placeholder: The three cards should have appeared in a row.
+    validations:
+      required: false
+  - type: dropdown
+    id: board-kind
+    attributes:
+      label: Board kind
+      description: Which surface were you on?
+      options:
+        - Canvas
+        - Sketch
+        - Build
+        - Map
+        - Flow
+        - Crew
+        - Other
+    validations:
+      required: false
+  - type: dropdown
+    id: agent
+    attributes:
+      label: Agent / provider
+      description: The provider Sketched was running for you. The name only — never a key.
+      options:
+        - Claude Code
+        - Codex
+        - OpenCode
+        - Grok
+        - Another provider
+        - No agent used
+    validations:
+      required: false
+  - type: input
+    id: app-version
+    attributes:
+      label: Sketched version
+      description: Settings → About shows it. "Send feedback" fills this in.
+      placeholder: 0.1.0 (arm64)
+    validations:
+      required: false
+  - type: input
+    id: macos-version
+    attributes:
+      label: macOS version
+      description: On macOS 26, name it as macOS 26.x.
+      placeholder: "26.1"
+    validations:
+      required: false
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or recordings
+      description: Drag images or a short screen recording here. They stay in this public issue.
+    validations:
+      required: false

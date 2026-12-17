@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Email the Sketched team
+    url: mailto:hello@sketched.sh
+    about: No GitHub account? Email us and we will file it for you.
+  - name: Sketched website
+    url: https://sketched.sh
+    about: What Sketched is, what is new, and how to get it.

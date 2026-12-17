@@ -1,0 +1,69 @@
+name: Idea
+description: A suggestion for something Sketched should do better or do next.
+title: "[Idea]: "
+labels: ["idea", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ideas are welcome, small ones included. Say what you were trying to get done — that is the part we can act on.
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What should Sketched do?
+      placeholder: Let me pin a sketch part to the top of the parts shelf.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it would help
+      description: The job you were doing when you wanted it.
+      placeholder: I reuse the same three parts on every board, and scrolling to find them…
+    validations:
+      required: false
+  - type: dropdown
+    id: board-kind
+    attributes:
+      label: Board kind
+      description: Where would you use it?
+      options:
+        - Canvas
+        - Sketch
+        - Build
+        - Map
+        - Flow
+        - Crew
+        - Other
+    validations:
+      required: false
+  - type: dropdown
+    id: agent
+    attributes:
+      label: Agent / provider
+      description: The provider you had selected. The name only — never a key.
+      options:
+        - Claude Code
+        - Codex
+        - OpenCode
+        - Grok
+        - Another provider
+        - No agent used
+    validations:
+      required: false
+  - type: input
+    id: app-version
+    attributes:
+      label: Sketched version
+      description: Added by Sketched's Send feedback dialog; remove it if you would rather not share it.
+      placeholder: 0.1.0 (arm64)
+    validations:
+      required: false
+  - type: input
+    id: macos-version
+    attributes:
+      label: macOS version
+      placeholder: "26.1"
+    validations:
+      required: false
